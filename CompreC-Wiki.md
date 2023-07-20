@@ -13,26 +13,28 @@ Copy code
 git clone https://github.com/Dourin/compreC.git
    ```
 Navigate to the project directory:
+   ```shell
 cd CompreC
+   ```
 Compile the source code using the 'make' command:
-go
-Copy code
+   ```shell
 make
+   ```
 Run the executable:
-bash
-Copy code
+   ```shell
 ./programme.exe [options]
-
+   ```
 ## Usage
 
 CompreC supports the following command-line options:
-
+   ```shell
 -h, --help: Display the help message.
 -o, --open: Open a zip file for browsing.
 -b, --bruteforce: Attempt to bruteforce the password for the zip file.
 -d, --dictionary <filename>: Attempt to bruteforce the password using a dictionary file.
 -e, --extract <filename>: Extract a specific file from the zip archive.
 -i, --include <filename>: Include a file in the zip archive.
+   ```
 Please note that some options may require additional arguments or user input.
 
 ## Examples
@@ -40,29 +42,22 @@ Please note that some options may require additional arguments or user input.
 Here are some examples demonstrating how to use CompreC:
 
 Open a zip file for browsing:
-bash
-Copy code
+   ```shell
 ./programme.exe -o
+   ```
 Attempt to bruteforce the password for the zip file:
-bash
-Copy code
    ```shell
 ./programme.exe -b
+   ```
 Attempt to bruteforce the password using a dictionary file:
-bash
-Copy code
    ```shell
 ./programme.exe -d dictionary.txt
    ```
 Extract a specific file from the zip archive:
-bash
-Copy code
    ```shell
 ./programme.exe -e file.txt
    ```
 Include a file in the zip archive:
-bash
-Copy code
    ```shell
 ./programme.exe -i file.txt
    ```
