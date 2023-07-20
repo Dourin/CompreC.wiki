@@ -9,7 +9,9 @@ To start using CompreC, please ensure that you have the 'make' utility installed
 Clone the repository:
 bash
 Copy code
+   ```shell
 git clone https://github.com/Dourin/compreC.git
+   ```
 Navigate to the project directory:
 bash
 Copy code
