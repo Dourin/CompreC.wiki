@@ -13,8 +13,6 @@ Copy code
 git clone https://github.com/Dourin/compreC.git
    ```
 Navigate to the project directory:
-bash
-Copy code
 cd CompreC
 Compile the source code using the 'make' command:
 go
@@ -48,18 +46,24 @@ Copy code
 Attempt to bruteforce the password for the zip file:
 bash
 Copy code
+   ```shell
 ./programme.exe -b
 Attempt to bruteforce the password using a dictionary file:
 bash
 Copy code
+   ```shell
 ./programme.exe -d dictionary.txt
+   ```
 Extract a specific file from the zip archive:
 bash
 Copy code
+   ```shell
 ./programme.exe -e file.txt
+   ```
 Include a file in the zip archive:
 bash
 Copy code
+   ```shell
 ./programme.exe -i file.txt
-
+   ```
 Feel free to explore CompreC's various options and leverage its capabilities for efficient zip archive management. If you encounter any issues or have questions, refer to the provided help message using the -h or --help option or consult the documentation for further guidance. Happy zipping!
